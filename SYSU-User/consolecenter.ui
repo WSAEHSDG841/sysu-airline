@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ConsoleCenter</class>
+ <widget class="QMainWindow" name="ConsoleCenter">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>ConsoleCenter</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="Navigator" name="navigator" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>600</y>
+      <width>1200</width>
+      <height>100</height>
+     </rect>
+    </property>
+    <property name="focusPolicy">
+     <enum>Qt::FocusPolicy::ClickFocus</enum>
+    </property>
+   </widget>
+   <widget class="QStackedWidget" name="PageTurner">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>100</y>
+      <width>1200</width>
+      <height>500</height>
+     </rect>
+    </property>
+    <property name="focusPolicy">
+     <enum>Qt::FocusPolicy::ClickFocus</enum>
+    </property>
+    <property name="currentIndex">
+     <number>8</number>
+    </property>
+    <widget class="MainMeun" name="mainMeun"/>
+    <widget class="CancelTicket" name="cancelTicket"/>
+    <widget class="DeleteOrder" name="deleteOrder"/>
+    <widget class="MyOrder" name="myOrder"/>
+    <widget class="VerifyTicket" name="verifyTicket"/>
+    <widget class="FlightQuery" name="flightQuery"/>
+    <widget class="BuyTicket" name="buyTicket"/>
+    <widget class="Reimbursement" name="reimbursement"/>
+    <widget class="MainWindow" name="UserCenter"/>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1200</width>
+      <height>700</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background:#ffffff;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="TopNavigator" name="topNavigator" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1200</width>
+      <height>100</height>
+     </rect>
+    </property>
+   </widget>
+   <zorder>label</zorder>
+   <zorder>navigator</zorder>
+   <zorder>PageTurner</zorder>
+   <zorder>topNavigator</zorder>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1200</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>Navigator</class>
+   <extends>QWidget</extends>
+   <header location="global">Navigator/Navigator.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>TopNavigator</class>
+   <extends>QWidget</extends>
+   <header location="global">TopNavigator/topnavigator.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>MainMeun</class>
+   <extends>QWidget</extends>
+   <header location="global">MainMeun/MainMeun.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>BuyTicket</class>
+   <extends>QWidget</extends>
+   <header location="global">BuyTicket/BuyTicket.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>FlightQuery</class>
+   <extends>QWidget</extends>
+   <header location="global">FlightQuery/FlightQuery.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>VerifyTicket</class>
+   <extends>QWidget</extends>
+   <header location="global">VerifyTicket/VerifyTicket.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>CancelTicket</class>
+   <extends>QWidget</extends>
+   <header location="global">CancelTicket/CancelTicket.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>Reimbursement</class>
+   <extends>QWidget</extends>
+   <header location="global">Reimbursement/reimbursement.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>MainWindow</class>
+   <extends>QWidget</extends>
+   <header location="global">UserCenter/UserCenter.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>DeleteOrder</class>
+   <extends>QWidget</extends>
+   <header location="global">DeleteOrder/Deleteorder.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>MyOrder</class>
+   <extends>QWidget</extends>
+   <header location="global">MyOrder/MyOrder.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

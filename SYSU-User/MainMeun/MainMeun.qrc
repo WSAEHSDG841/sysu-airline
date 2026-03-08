@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>MainMeun/nbg.png</file>
+        <file>MainMeun/logo.png</file>
+    </qresource>
+</RCC>

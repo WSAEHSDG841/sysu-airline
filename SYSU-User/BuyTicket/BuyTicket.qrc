@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>BuyTicket/D2Dbg.png</file>
+        <file>BuyTicket/datebg.png</file>
+        <file>BuyTicket/sortchoose.png</file>
+        <file>BuyTicket/sortnormal.png</file>
+        <file>BuyTicket/swap.png</file>
+    </qresource>
+</RCC>

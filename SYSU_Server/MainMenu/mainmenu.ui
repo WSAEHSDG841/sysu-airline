@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainMenu</class>
+ <widget class="QWidget" name="MainMenu">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color:transparent;</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1200</width>
+     <height>500</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="pixmap">
+    <pixmap resource="MainMenu.qrc">:/image/MainBackground.png</pixmap>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="addFlightBtn">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>120</y>
+     <width>180</width>
+     <height>60</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>微软雅黑</family>
+     <pointsize>22</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+background: rgba(235, 253, 255, 204);
+border: 2px solid rgb(154, 215, 250);
+border-radius: 15px;
+color: rgb(42, 74, 156)
+}
+
+QPushButton:hover{
+background: rgba(235, 253, 255, 230);
+}
+
+QPushButton:pressed{
+background: rgba(235, 253, 255, 180);
+}</string>
+   </property>
+   <property name="text">
+    <string>添加航班</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="searchFlightBtn">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>210</y>
+     <width>180</width>
+     <height>60</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>微软雅黑</family>
+     <pointsize>22</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+background: rgba(235, 253, 255, 204);
+border: 2px solid rgb(154, 215, 250);
+border-radius: 15px;
+color: rgb(42, 74, 156)
+}
+
+QPushButton:hover{
+background: rgba(235, 253, 255, 230);
+}
+
+QPushButton:pressed{
+background: rgba(235, 253, 255, 180);
+}</string>
+   </property>
+   <property name="text">
+    <string>航班查询</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="searchCityBtn">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>300</y>
+     <width>180</width>
+     <height>60</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>微软雅黑</family>
+     <pointsize>22</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+background: rgba(235, 253, 255, 204);
+border: 2px solid rgb(154, 215, 250);
+border-radius: 15px;
+color: rgb(42, 74, 156)
+}
+
+QPushButton:hover{
+background: rgba(235, 253, 255, 230);
+}
+
+QPushButton:pressed{
+background: rgba(235, 253, 255, 180);
+}</string>
+   </property>
+   <property name="text">
+    <string>城市查询</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="searchPortBtn">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>400</y>
+     <width>180</width>
+     <height>60</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>微软雅黑</family>
+     <pointsize>22</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+background: rgba(235, 253, 255, 204);
+border: 2px solid rgb(154, 215, 250);
+border-radius: 15px;
+color: rgb(42, 74, 156)
+}
+
+QPushButton:hover{
+background: rgba(235, 253, 255, 230);
+}
+
+QPushButton:pressed{
+background: rgba(235, 253, 255, 180);
+}</string>
+   </property>
+   <property name="text">
+    <string>机场查询</string>
+   </property>
+  </widget>
+  <zorder>searchPortBtn</zorder>
+  <zorder>searchCityBtn</zorder>
+  <zorder>searchFlightBtn</zorder>
+  <zorder>addFlightBtn</zorder>
+  <zorder>label</zorder>
+ </widget>
+ <resources>
+  <include location="MainMenu.qrc"/>
+ </resources>
+ <connections/>
+</ui>

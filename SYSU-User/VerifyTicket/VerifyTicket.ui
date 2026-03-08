@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VerifyTicket</class>
+ <widget class="QWidget" name="VerifyTicket">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1200</width>
+     <height>500</height>
+    </rect>
+   </property>
+   <widget class="CreateOrder" name="payPage"/>
+   <widget class="VerifySuccessful" name="verifyCertain"/>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>CreateOrder</class>
+   <extends>QWidget</extends>
+   <header location="global">VerifyTicket/CreateOrder/CreateOrder.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>VerifySuccessful</class>
+   <extends>QWidget</extends>
+   <header location="global">VerifyTicket/VerifySuccessful/VerifySuccessful.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

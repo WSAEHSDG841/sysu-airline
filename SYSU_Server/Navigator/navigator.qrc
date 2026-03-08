@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/icon">
+        <file>Navigator/icon.png</file>
+        <file>Navigator/button.png</file>
+    </qresource>
+</RCC>

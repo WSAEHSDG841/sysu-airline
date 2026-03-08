@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ConsoleCenter</class>
+ <widget class="QMainWindow" name="ConsoleCenter">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="windowTitle">
+   <string>ConsoleCenter</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="Navigator" name="navigator" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>600</y>
+      <width>1200</width>
+      <height>100</height>
+     </rect>
+    </property>
+    <property name="focusPolicy">
+     <enum>Qt::FocusPolicy::NoFocus</enum>
+    </property>
+   </widget>
+   <widget class="TopNavigator" name="topNavigator" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1200</width>
+      <height>100</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QStackedWidget" name="PageTurner">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>100</y>
+      <width>1200</width>
+      <height>500</height>
+     </rect>
+    </property>
+    <property name="sizePolicy">
+     <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+      <horstretch>0</horstretch>
+      <verstretch>0</verstretch>
+     </sizepolicy>
+    </property>
+    <property name="focusPolicy">
+     <enum>Qt::FocusPolicy::NoFocus</enum>
+    </property>
+    <property name="currentIndex">
+     <number>1</number>
+    </property>
+    <widget class="MainMenu" name="mainMenu"/>
+    <widget class="AddFlight" name="addFlight"/>
+    <widget class="SearchFlight" name="searchFlight"/>
+    <widget class="SearchCity" name="searchCity"/>
+    <widget class="SearchPort" name="searchPort"/>
+    <widget class="ModifyFlight" name="modifyFlight"/>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1200</width>
+      <height>700</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background:#ffffff;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <zorder>label</zorder>
+   <zorder>navigator</zorder>
+   <zorder>topNavigator</zorder>
+   <zorder>PageTurner</zorder>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1200</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>SearchFlight</class>
+   <extends>QWidget</extends>
+   <header location="global">SearchFlight/SearchFlight.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>Navigator</class>
+   <extends>QWidget</extends>
+   <header location="global">Navigator/Navigator.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>MainMenu</class>
+   <extends>QWidget</extends>
+   <header location="global">MainMenu/mainmenu.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>TopNavigator</class>
+   <extends>QWidget</extends>
+   <header location="global">TopNavigator/topnavigator.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>AddFlight</class>
+   <extends>QWidget</extends>
+   <header location="global">AddFlight/addflight.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>ModifyFlight</class>
+   <extends>QWidget</extends>
+   <header location="global">ModifyFlight/modifyflight.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>SearchCity</class>
+   <extends>QWidget</extends>
+   <header location="global">SearchCity/SearchCity.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>SearchPort</class>
+   <extends>QWidget</extends>
+   <header location="global">SearchPort/SearchPort.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

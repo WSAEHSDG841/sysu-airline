@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icon">
+        <file>LongArrow.png</file>
+    </qresource>
+</RCC>

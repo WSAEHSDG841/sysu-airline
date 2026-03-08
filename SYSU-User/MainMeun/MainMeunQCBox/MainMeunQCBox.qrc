@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>MainMeunQCBox/swap.png</file>
+    </qresource>
+</RCC>
